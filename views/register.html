@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskSphere • Register</title>
+  <link rel="stylesheet" href="/public/css/styles.css">
+</head>
+<body>
+  <div class="auth-box">
+    <h1>Create your account</h1>
+    <p class="notice">Use a valid email. Password must be at least 6 characters.</p>
+
+    <form id="register-form">
+      <div class="row">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" required placeholder="Your name">
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" required placeholder="you@example.com">
+        </div>
+      </div>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" required minlength="6" placeholder="Create a password">
+
+      <button type="submit" class="btn">Sign up</button>
+    </form>
+
+    <p class="switch-link">Already have an account? <a href="/login">Log in</a></p>
+  </div>
+  <script src="/public/js/register.js"></script>
+</body>
+</html>
